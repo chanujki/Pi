@@ -1,14 +1,14 @@
 import express from "express";
 import { GoogleGenAI, ThinkingLevel, Type } from "@google/genai";
 function getAiClient() {
-    const apiKey = process.env.GEMINI_API_KEY;
+    const apiKey = "AQ.Ab8RN6IPmfgbs97v08dXbVWp7aozChlZcdC7zAIq6U3uZeN9kg";
     if (!apiKey) {
         throw new Error("GEMINI_API_KEY is not configured in Vercel Environment Variables.");
     }
     return new GoogleGenAI({ apiKey });
 }
 function getTtsAiClient() {
-    const apiKey = process.env.GEMINI_API_KEY;
+    const apiKey = "AQ.Ab8RN6IPmfgbs97v08dXbVWp7aozChlZcdC7zAIq6U3uZeN9kg";
     if (!apiKey) {
         throw new Error("GEMINI_API_KEY is not configured in Vercel Environment Variables.");
     }
